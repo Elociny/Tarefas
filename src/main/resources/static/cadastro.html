@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Tarefa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<h1>Cadastro de Tarefa</h1>
+
+<form id="form-tarefa">
+    <label for="titulo">Titulo </label>
+    <input type="text" id="titulo" placeholder="Título" required><br><br>
+
+    <label for="responsavel">Responsavel </label>
+    <input type="text" id="responsavel" placeholder="Responsável" required><br><br>
+
+    <label for="dataTermino">Data de término </label>
+    <input type="date" id="dataTermino" required><br><br>
+
+    <div class="coluna">
+        <label for="detalhamento">Detalhamento </label>
+        <textarea id="detalhamento" placeholder="Detalhamento"></textarea><br><br>
+    </div>
+
+
+    <button class="cadastro" type="submit">Salvar</button>
+</form>
+
+<p id="mensagem"></p>
+
+<script src="js/cadastro.js"></script>
+</body>
+
+</html>
